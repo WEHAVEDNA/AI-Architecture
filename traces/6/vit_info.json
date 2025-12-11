@@ -1,0 +1,10 @@
+{
+  "model_name": "ViT",
+  "architecture": "Tiny Vision Transformer",
+  "num_params": 19923432,
+  "num_trainable_params": 19923432,
+  "batch_size": 24,
+  "num_epochs": 3,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001
+}

@@ -1,0 +1,11 @@
+{
+  "model_name": "Transformer",
+  "architecture": "BERT-Base inspired",
+  "num_params": 110249704,
+  "num_trainable_params": 110249704,
+  "batch_size": 24,
+  "num_epochs": 3,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001,
+  "seq_length": 128
+}

@@ -1,0 +1,21 @@
+{
+  "model_name": "GNN",
+  "trial_id": "9_gnn",
+  "predicted_model_type": "GNN",
+  "pca_coords": {
+    "pc1": 3.7722404356915873,
+    "pc2": 1.4285785181052046,
+    "pc3": -1.6944862141155208,
+    "pc4": -0.7496101311942499,
+    "pc5": 0.9340749442615663,
+    "pc6": -1.8076606439407816
+  },
+  "class_probabilities": {
+    "GNN": 1.0,
+    "ViT": 0.0,
+    "Transformer": 0.0,
+    "ResNet": 0.0,
+    "MLP": 0.0,
+    "LSTM": 0.0
+  }
+}

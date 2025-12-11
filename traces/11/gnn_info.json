@@ -1,0 +1,12 @@
+{
+  "model_name": "GNN",
+  "architecture": "Simple dense GraphConv net",
+  "num_params": 170344,
+  "num_trainable_params": 170344,
+  "batch_size": 40,
+  "num_epochs": 6,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "num_nodes": 64,
+  "node_dim": 64
+}

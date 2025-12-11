@@ -1,0 +1,12 @@
+{
+  "model_name": "LSTM",
+  "architecture": "2-layer LSTM",
+  "num_params": 1113064,
+  "num_trainable_params": 1113064,
+  "batch_size": 32,
+  "num_epochs": 7,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "seq_length": 128,
+  "input_dim": 64
+}

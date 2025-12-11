@@ -1,0 +1,87 @@
+============================================================
+PC-SPACE MODEL EVALUATION (prediction vs ground truth)
+============================================================
+
+[tgt=mean_power]
+  n_samples       : 90
+  mean(y_true)    : 35.201
+  mean(y_pred)    : 35.201
+  MAE             : 2.153
+  RMSE            : 3.147
+  R^2             : 0.966
+  MAPE            : 7.09%
+
+[tgt=p95_power]
+  n_samples       : 90
+  mean(y_true)    : 83.273
+  mean(y_pred)    : 83.273
+  MAE             : 4.171
+  RMSE            : 6.237
+  R^2             : 0.985
+  MAPE            : 8.14%
+
+[tgt=mean_temp]
+  n_samples       : 90
+  mean(y_true)    : 54.124
+  mean(y_pred)    : 54.124
+  MAE             : 5.481
+  RMSE            : 6.428
+  R^2             : 0.632
+  MAPE            : 10.32%
+
+[tgt=max_temp]
+  n_samples       : 90
+  mean(y_true)    : 60.067
+  mean(y_pred)    : 60.067
+  MAE             : 5.023
+  RMSE            : 6.091
+  R^2             : 0.686
+  MAPE            : 8.48%
+
+[tgt=energy_j]
+  n_samples       : 90
+  mean(y_true)    : 2016.333
+  mean(y_pred)    : 2016.333
+  MAE             : 283.590
+  RMSE            : 499.794
+  R^2             : 0.887
+  MAPE            : 15.14%
+
+[tgt=P_idle]
+  n_samples       : 90
+  mean(y_true)    : 123.946
+  mean(y_pred)    : 123.946
+  MAE             : 146.587
+  RMSE            : 342.731
+  R^2             : 0.619
+  MAPE            : 621.42%
+
+[tgt=alpha]
+  n_samples       : 90
+  mean(y_true)    : -71.595
+  mean(y_pred)    : -71.595
+  MAE             : 150.880
+  RMSE            : 348.077
+  R^2             : 0.608
+  MAPE            : 6718.86%
+
+[tgt=beta]
+  n_samples       : 90
+  mean(y_true)    : 1.000
+  mean(y_pred)    : 1.000
+  MAE             : 0.000
+  RMSE            : 0.000
+  R^2             : nan
+  MAPE            : 0.00%
+
+[tgt=duration_sec]
+  n_samples       : 90
+  mean(y_true)    : 55.211
+  mean(y_pred)    : 55.211
+  MAE             : 4.413
+  RMSE            : 5.745
+  R^2             : 0.879
+  MAPE            : 8.93%
+
+Per-row predictions + residuals saved to:
+  models/pc_trace_eval_metrics.csv

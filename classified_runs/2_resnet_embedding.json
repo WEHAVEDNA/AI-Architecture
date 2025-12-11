@@ -1,0 +1,21 @@
+{
+  "model_name": "ResNet",
+  "trial_id": "2_resnet",
+  "predicted_model_type": "ResNet",
+  "pca_coords": {
+    "pc1": 0.46782879998212945,
+    "pc2": -1.5802604350387854,
+    "pc3": 2.9399879251188192,
+    "pc4": 0.25488804093155376,
+    "pc5": 0.6119023539544757,
+    "pc6": 0.36195911536382186
+  },
+  "class_probabilities": {
+    "ResNet": 1.0,
+    "ViT": 0.0,
+    "Transformer": 0.0,
+    "MLP": 0.0,
+    "LSTM": 0.0,
+    "GNN": 0.0
+  }
+}

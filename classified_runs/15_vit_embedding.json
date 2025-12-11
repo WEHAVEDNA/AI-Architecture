@@ -1,0 +1,21 @@
+{
+  "model_name": "ViT",
+  "trial_id": "15_vit",
+  "predicted_model_type": "ViT",
+  "pca_coords": {
+    "pc1": -4.831052479940735,
+    "pc2": 0.1083069718651778,
+    "pc3": -0.17268089452593022,
+    "pc4": -1.2541977333452805,
+    "pc5": -0.4398254528240361,
+    "pc6": 0.4671321970205939
+  },
+  "class_probabilities": {
+    "ViT": 1.0,
+    "Transformer": 0.0,
+    "ResNet": 0.0,
+    "MLP": 0.0,
+    "LSTM": 0.0,
+    "GNN": 0.0
+  }
+}

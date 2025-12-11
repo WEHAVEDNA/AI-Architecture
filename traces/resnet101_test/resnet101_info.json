@@ -1,0 +1,11 @@
+{
+  "model_name": "ResNet-101",
+  "architecture": "ResNet-101 (3, 4, 23, 3 bottleneck blocks)",
+  "num_params": 41772584,
+  "num_trainable_params": 41772584,
+  "batch_size": 12,
+  "num_epochs": 5,
+  "optimizer": "SGD",
+  "learning_rate": 0.01,
+  "input_shape": "(3, 224, 224)"
+}

@@ -1,0 +1,10 @@
+{
+  "model_name": "ResNet",
+  "architecture": "ResNet-50 inspired (no residual connections)",
+  "num_params": 22780456,
+  "num_trainable_params": 22780456,
+  "batch_size": 30,
+  "num_epochs": 4,
+  "optimizer": "SGD",
+  "learning_rate": 0.01
+}

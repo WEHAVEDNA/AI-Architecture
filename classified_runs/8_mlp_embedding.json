@@ -1,0 +1,21 @@
+{
+  "model_name": "MLP",
+  "trial_id": "8_mlp",
+  "predicted_model_type": "MLP",
+  "pca_coords": {
+    "pc1": 4.527978267422626,
+    "pc2": 1.5673670056131912,
+    "pc3": -1.1756622274947235,
+    "pc4": 0.16299759441148587,
+    "pc5": 1.341667649233612,
+    "pc6": 0.8181984039152409
+  },
+  "class_probabilities": {
+    "MLP": 1.0,
+    "ViT": 0.0,
+    "Transformer": 0.0,
+    "ResNet": 0.0,
+    "LSTM": 0.0,
+    "GNN": 0.0
+  }
+}

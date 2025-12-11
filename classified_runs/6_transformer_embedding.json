@@ -1,0 +1,21 @@
+{
+  "model_name": "Transformer",
+  "trial_id": "6_transformer",
+  "predicted_model_type": "Transformer",
+  "pca_coords": {
+    "pc1": -14.119540109520562,
+    "pc2": 7.159014788566573,
+    "pc3": -8.73100058561535,
+    "pc4": -3.4470017722568627,
+    "pc5": 7.097517333064656,
+    "pc6": 3.7236531176933028
+  },
+  "class_probabilities": {
+    "Transformer": 1.0,
+    "ViT": 0.0,
+    "ResNet": 0.0,
+    "MLP": 0.0,
+    "LSTM": 0.0,
+    "GNN": 0.0
+  }
+}

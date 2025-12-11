@@ -1,0 +1,11 @@
+{
+  "model_name": "MLP",
+  "architecture": "3-layer MLP",
+  "num_params": 5235176,
+  "num_trainable_params": 5235176,
+  "batch_size": 32,
+  "num_epochs": 7,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "input_dim": 1024
+}

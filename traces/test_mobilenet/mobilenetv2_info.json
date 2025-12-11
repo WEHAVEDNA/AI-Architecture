@@ -1,0 +1,12 @@
+{
+  "model_name": "MobileNetV2",
+  "architecture": "MobileNetV2 with inverted residual blocks and depthwise separable convolutions",
+  "num_params": 3504872,
+  "num_trainable_params": 3504872,
+  "batch_size": 16,
+  "num_epochs": 5,
+  "optimizer": "SGD",
+  "learning_rate": 0.01,
+  "input_shape": "(3, 224, 224)",
+  "width_multiplier": 1.0
+}

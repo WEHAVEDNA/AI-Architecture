@@ -1,0 +1,47 @@
+[
+  {
+    "timestamp": 1765377423.428169,
+    "gpu_util": 100.0,
+    "mem_util": 84.0,
+    "temp": 42.0,
+    "power": 36.27,
+    "mem_used_gb": 3.7685546875,
+    "mem_total_gb": 16.0
+  },
+  {
+    "timestamp": 1765377423.8641179,
+    "gpu_util": 91.0,
+    "mem_util": 59.0,
+    "temp": 48.0,
+    "power": 66.84,
+    "mem_used_gb": 3.7685546875,
+    "mem_total_gb": 16.0
+  },
+  {
+    "timestamp": 1765377424.304033,
+    "gpu_util": 91.0,
+    "mem_util": 59.0,
+    "temp": 48.0,
+    "power": 66.84,
+    "mem_used_gb": 3.7685546875,
+    "mem_total_gb": 16.0
+  },
+  {
+    "timestamp": 1765377424.7417092,
+    "gpu_util": 73.0,
+    "mem_util": 52.0,
+    "temp": 47.0,
+    "power": 110.27,
+    "mem_used_gb": 3.7685546875,
+    "mem_total_gb": 16.0
+  },
+  {
+    "timestamp": 1765377425.211524,
+    "gpu_util": 35.0,
+    "mem_util": 24.0,
+    "temp": 49.0,
+    "power": 125.17,
+    "mem_used_gb": 3.7685546875,
+    "mem_total_gb": 16.0
+  }
+]

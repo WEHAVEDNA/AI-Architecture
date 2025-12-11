@@ -1,0 +1,21 @@
+{
+  "model_name": "LSTM",
+  "trial_id": "10_lstm",
+  "predicted_model_type": "LSTM",
+  "pca_coords": {
+    "pc1": 3.798562907420801,
+    "pc2": -3.147861760218559,
+    "pc3": 0.41957586145281456,
+    "pc4": -0.44153696820973315,
+    "pc5": 0.10588838601750336,
+    "pc6": 0.175919268559438
+  },
+  "class_probabilities": {
+    "LSTM": 1.0,
+    "ViT": 0.0,
+    "Transformer": 0.0,
+    "ResNet": 0.0,
+    "MLP": 0.0,
+    "GNN": 0.0
+  }
+}
